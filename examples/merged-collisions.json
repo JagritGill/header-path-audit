@@ -1,0 +1,18 @@
+{
+  "width": 6,
+  "delimiter": " / ",
+  "bands": [
+    [
+      {"start": 1, "width": 1, "label": "Net / paid"},
+      {"start": 2, "width": 1, "label": "Net"},
+      {"start": 3, "width": 2, "label": "Gross"},
+      {"start": 5, "width": 2, "label": "Fee"}
+    ],
+    [
+      {"start": 1, "width": 1, "label": "value"},
+      {"start": 2, "width": 1, "label": "paid / value"},
+      {"start": 3, "width": 2, "label": "tax"},
+      {"start": 6, "width": 1, "label": "total"}
+    ]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "width": 3,
+  "delimiter": " / ",
+  "bands": [
+    [{"start": 1, "width": 2, "label": "Net"}, {"start": 3, "width": 1, "label": "Fee"}],
+    [{"start": 1, "width": 1, "label": "count"}, {"start": 2, "width": 1, "label": "value"},
+     {"start": 3, "width": 1, "label": "total"}]
+  ]
+}
